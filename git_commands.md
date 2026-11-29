@@ -12,4 +12,6 @@ git add <file_name>
 - This command adds the specified file(s) to the staging area, preparing them to be included in the next commit. You can also use `git add .` to stage all changes in the current directory.
 
 git commit -m "<commit_message>"
-- This command creates a new commit with the changes that have been staged. The `-m` option allows you to provide a commit message directly in the command line.    
+- This command creates a new commit with the changes that have been staged. The `-m` option allows you to provide a commit message directly in the command line.
+- This is some new changes
+- 
